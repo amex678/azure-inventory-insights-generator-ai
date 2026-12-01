@@ -422,20 +422,6 @@
   {
     "DisplayName": null,
     "SignInName": null,
-    "ObjectId": "14f720fd-fd42-429c-b3e1-b865c7f3bf93",
-    "ObjectType": "User",
-    "RoleDefinitionName": "SRE Agent Administrator",
-    "RoleDefinitionId": "e79298df-d852-4c6d-84f9-5d13249d1e55",
-    "Scope": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-srepoc-agent-aue/providers/Microsoft.App/agents/sre-srepoc-6h2ve7",
-    "ScopeKind": "Resource",
-    "ConditionVersion": null,
-    "Condition": null,
-    "Description": null,
-    "RoleAssignmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-srepoc-agent-aue/providers/Microsoft.App/agents/sre-srepoc-6h2ve7/providers/Microsoft.Authorization/roleAssignments/91dbd2c1-7d57-5caf-8043-463452601b9c"
-  },
-  {
-    "DisplayName": null,
-    "SignInName": null,
     "ObjectId": "d71aa048-0ae8-4569-b4c5-1f171f1ac2e0",
     "ObjectType": "ServicePrincipal",
     "RoleDefinitionName": "Log Analytics Reader",
@@ -474,20 +460,6 @@
     "Condition": null,
     "Description": null,
     "RoleAssignmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-srepoc-workload-aue/providers/Microsoft.Authorization/roleAssignments/de3fbafd-b48d-59c9-a3bf-bf852e70e13e"
-  },
-  {
-    "DisplayName": null,
-    "SignInName": null,
-    "ObjectId": "50e49ef0-b31d-4c1a-9413-74a9359d7366",
-    "ObjectType": "User",
-    "RoleDefinitionName": "SRE Agent Administrator",
-    "RoleDefinitionId": "e79298df-d852-4c6d-84f9-5d13249d1e55",
-    "Scope": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-aue/providers/Microsoft.App/agents/sre-srepoc-6h2ve7",
-    "ScopeKind": "Resource",
-    "ConditionVersion": null,
-    "Condition": null,
-    "Description": null,
-    "RoleAssignmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-aue/providers/Microsoft.App/agents/sre-srepoc-6h2ve7/providers/Microsoft.Authorization/roleAssignments/2642fef1-2dbc-4097-ab30-f7d307b00ded"
   },
   {
     "DisplayName": null,
@@ -810,6 +782,20 @@
     "Condition": null,
     "Description": null,
     "RoleAssignmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-azurestudy-20261125-4ffa6a1/providers/Microsoft.KeyVault/vaults/kv-azstudy-4ffa6a1/providers/Microsoft.Authorization/roleAssignments/84ca60a0-67a3-4544-b04f-e7e7bc25d93d"
+  },
+  {
+    "DisplayName": null,
+    "SignInName": null,
+    "ObjectId": "50e49ef0-b31d-4c1a-9413-74a9359d7366",
+    "ObjectType": "User",
+    "RoleDefinitionName": "SRE Agent Administrator",
+    "RoleDefinitionId": "e79298df-d852-4c6d-84f9-5d13249d1e55",
+    "Scope": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-srepoc-agent-jpe/providers/Microsoft.App/agents/sre-srepoc-jpe-6h2ve7",
+    "ScopeKind": "Resource",
+    "ConditionVersion": null,
+    "Condition": null,
+    "Description": null,
+    "RoleAssignmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-srepoc-agent-jpe/providers/Microsoft.App/agents/sre-srepoc-jpe-6h2ve7/providers/Microsoft.Authorization/roleAssignments/63da78dc-46ca-5f07-9e11-fa841f18a739"
   },
   {
     "DisplayName": null,

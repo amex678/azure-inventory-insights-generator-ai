@@ -176,17 +176,6 @@
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-inventory-demo/providers/Microsoft.Network/networkInterfaces/nic-vm-demo-db-01"
   },
   {
-    "Name": "nic-vm-demo-app-02",
-    "ResourceType": "Microsoft.Network/networkInterfaces",
-    "ResourceGroupName": "rg-inventory-demo",
-    "Location": "japaneast",
-    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": null,
-    "Kind": null,
-    "Tags": "project=AzureInventoryDemo;env=demo;owner=demo",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-inventory-demo/providers/Microsoft.Network/networkInterfaces/nic-vm-demo-app-02"
-  },
-  {
     "Name": "nic-vm-demo-app-01",
     "ResourceType": "Microsoft.Network/networkInterfaces",
     "ResourceGroupName": "rg-inventory-demo",
@@ -196,6 +185,17 @@
     "Kind": null,
     "Tags": "project=AzureInventoryDemo;env=demo;owner=demo",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-inventory-demo/providers/Microsoft.Network/networkInterfaces/nic-vm-demo-app-01"
+  },
+  {
+    "Name": "nic-vm-demo-app-02",
+    "ResourceType": "Microsoft.Network/networkInterfaces",
+    "ResourceGroupName": "rg-inventory-demo",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "project=AzureInventoryDemo;env=demo;owner=demo",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-inventory-demo/providers/Microsoft.Network/networkInterfaces/nic-vm-demo-app-02"
   },
   {
     "Name": "nic-vm-demo-web-01",
@@ -528,17 +528,6 @@
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-nwri-jpe-20260709/providers/Microsoft.Network/virtualNetworks/vnet-nwri-jpe"
   },
   {
-    "Name": "vm-nwri-src-jpe-nic",
-    "ResourceType": "Microsoft.Network/networkInterfaces",
-    "ResourceGroupName": "rg-nwri-jpe-20260709",
-    "Location": "japaneast",
-    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": null,
-    "Kind": null,
-    "Tags": "purpose=demo;owner=csa;demoTheme=network-watcher-rule-impact;createdBy=GitHubCopilotBrowserAutomation;deleteAfter=2026-07-31",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-nwri-jpe-20260709/providers/Microsoft.Network/networkInterfaces/vm-nwri-src-jpe-nic"
-  },
-  {
     "Name": "vm-nwri-dst-jpe-nic",
     "ResourceType": "Microsoft.Network/networkInterfaces",
     "ResourceGroupName": "rg-nwri-jpe-20260709",
@@ -548,6 +537,17 @@
     "Kind": null,
     "Tags": "purpose=demo;owner=csa;demoTheme=network-watcher-rule-impact;createdBy=GitHubCopilotBrowserAutomation;deleteAfter=2026-07-31",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-nwri-jpe-20260709/providers/Microsoft.Network/networkInterfaces/vm-nwri-dst-jpe-nic"
+  },
+  {
+    "Name": "vm-nwri-src-jpe-nic",
+    "ResourceType": "Microsoft.Network/networkInterfaces",
+    "ResourceGroupName": "rg-nwri-jpe-20260709",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=demo;owner=csa;demoTheme=network-watcher-rule-impact;createdBy=GitHubCopilotBrowserAutomation;deleteAfter=2026-07-31",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-nwri-jpe-20260709/providers/Microsoft.Network/networkInterfaces/vm-nwri-src-jpe-nic"
   },
   {
     "Name": "vm-nwri-dst-jpe",
@@ -1771,6 +1771,50 @@
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-azurestudy-20261125-4ffa6a1/providers/Microsoft.Web/sites/app-azurestudy-4ffa6a1"
   },
   {
+    "Name": "id-sre-srepoc-jpe-6h2ve7",
+    "ResourceType": "Microsoft.ManagedIdentity/userAssignedIdentities",
+    "ResourceGroupName": "rg-srepoc-agent-jpe",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=sre-agent-poc;environment=nonproduction",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-jpe/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-sre-srepoc-jpe-6h2ve7"
+  },
+  {
+    "Name": "law-sre-srepoc-jpe-6h2ve7",
+    "ResourceType": "Microsoft.OperationalInsights/workspaces",
+    "ResourceGroupName": "rg-srepoc-agent-jpe",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=sre-agent-poc;environment=nonproduction",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-jpe/providers/Microsoft.OperationalInsights/workspaces/law-sre-srepoc-jpe-6h2ve7"
+  },
+  {
+    "Name": "appi-sre-srepoc-jpe-6h2ve7",
+    "ResourceType": "Microsoft.Insights/components",
+    "ResourceGroupName": "rg-srepoc-agent-jpe",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": "web",
+    "Tags": "purpose=sre-agent-poc;environment=nonproduction",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-jpe/providers/Microsoft.Insights/components/appi-sre-srepoc-jpe-6h2ve7"
+  },
+  {
+    "Name": "sre-srepoc-jpe-6h2ve7",
+    "ResourceType": "Microsoft.App/agents",
+    "ResourceGroupName": "rg-srepoc-agent-jpe",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=sre-agent-poc;environment=nonproduction",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-jpe/providers/Microsoft.App/agents/sre-srepoc-jpe-6h2ve7"
+  },
+  {
     "Name": "pip-nat-srepoc-6h2ve7",
     "ResourceType": "Microsoft.Network/publicIPAddresses",
     "ResourceGroupName": "rg-srepoc-workload-aue",
@@ -1780,17 +1824,6 @@
     "Kind": null,
     "Tags": "purpose=sre-agent-poc;environment=demo;lifecycle=manual-retention;createdBy=bicep",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-workload-aue/providers/Microsoft.Network/publicIPAddresses/pip-nat-srepoc-6h2ve7"
-  },
-  {
-    "Name": "id-srepoc-agent-6h2ve7",
-    "ResourceType": "Microsoft.ManagedIdentity/userAssignedIdentities",
-    "ResourceGroupName": "rg-srepoc-agent-aue",
-    "Location": "australiaeast",
-    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": null,
-    "Kind": null,
-    "Tags": "purpose=sre-agent-poc;environment=demo;lifecycle=manual-retention;createdBy=bicep",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-aue/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-srepoc-agent-6h2ve7"
   },
   {
     "Name": "nsg-srepoc-6h2ve7",
@@ -1815,17 +1848,6 @@
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-workload-aue/providers/Microsoft.Network/virtualNetworks/vnet-srepoc-6h2ve7"
   },
   {
-    "Name": "law-srepoc-agent-6h2ve7",
-    "ResourceType": "Microsoft.OperationalInsights/workspaces",
-    "ResourceGroupName": "rg-srepoc-agent-aue",
-    "Location": "australiaeast",
-    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": null,
-    "Kind": null,
-    "Tags": "purpose=sre-agent-poc;environment=demo;lifecycle=manual-retention;createdBy=bicep",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-aue/providers/Microsoft.OperationalInsights/workspaces/law-srepoc-agent-6h2ve7"
-  },
-  {
     "Name": "nat-srepoc-6h2ve7",
     "ResourceType": "Microsoft.Network/natGateways",
     "ResourceGroupName": "rg-srepoc-workload-aue",
@@ -1835,17 +1857,6 @@
     "Kind": null,
     "Tags": "purpose=sre-agent-poc;environment=demo;lifecycle=manual-retention;createdBy=bicep",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-workload-aue/providers/Microsoft.Network/natGateways/nat-srepoc-6h2ve7"
-  },
-  {
-    "Name": "appi-srepoc-agent-6h2ve7",
-    "ResourceType": "Microsoft.Insights/components",
-    "ResourceGroupName": "rg-srepoc-agent-aue",
-    "Location": "australiaeast",
-    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": null,
-    "Kind": "web",
-    "Tags": "purpose=sre-agent-poc;environment=demo;lifecycle=manual-retention;createdBy=bicep",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-aue/providers/Microsoft.Insights/components/appi-srepoc-agent-6h2ve7"
   },
   {
     "Name": "nic-srepoc-6h2ve7",
@@ -1868,17 +1879,6 @@
     "Kind": null,
     "Tags": "purpose=sre-agent-poc;environment=demo;lifecycle=manual-retention;createdBy=bicep",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-workload-aue/providers/Microsoft.Compute/virtualMachines/vm-srepoc-6h2ve7"
-  },
-  {
-    "Name": "sre-srepoc-6h2ve7",
-    "ResourceType": "Microsoft.App/agents",
-    "ResourceGroupName": "rg-srepoc-agent-aue",
-    "Location": "australiaeast",
-    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": null,
-    "Kind": null,
-    "Tags": "purpose=sre-agent-poc;environment=demo;lifecycle=manual-retention;createdBy=bicep",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-aue/providers/Microsoft.App/agents/sre-srepoc-6h2ve7"
   },
   {
     "Name": "vm-srepoc-6h2ve7_OsDisk_1_aa795cc7242a41fca51f83f0dc1d1239",
@@ -1967,17 +1967,6 @@
     "Kind": null,
     "Tags": "purpose=sre-agent-poc;environment=demo;lifecycle=manual-retention;createdBy=bicep",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-workload-aue/providers/Microsoft.Insights/metricalerts/alert-srepoc-cpu-6h2ve7"
-  },
-  {
-    "Name": "Application Insights Smart Detection",
-    "ResourceType": "microsoft.insights/actiongroups",
-    "ResourceGroupName": "rg-srepoc-agent-aue",
-    "Location": "global",
-    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": null,
-    "Kind": null,
-    "Tags": "",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-aue/providers/microsoft.insights/actiongroups/Application Insights Smart Detection"
   },
   {
     "Name": "vm-srepoc-6h2ve7/MDE.Windows",
