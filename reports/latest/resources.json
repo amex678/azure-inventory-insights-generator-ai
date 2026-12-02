@@ -176,17 +176,6 @@
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-inventory-demo/providers/Microsoft.Network/networkInterfaces/nic-vm-demo-db-01"
   },
   {
-    "Name": "nic-vm-demo-app-01",
-    "ResourceType": "Microsoft.Network/networkInterfaces",
-    "ResourceGroupName": "rg-inventory-demo",
-    "Location": "japaneast",
-    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": null,
-    "Kind": null,
-    "Tags": "project=AzureInventoryDemo;env=demo;owner=demo",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-inventory-demo/providers/Microsoft.Network/networkInterfaces/nic-vm-demo-app-01"
-  },
-  {
     "Name": "nic-vm-demo-app-02",
     "ResourceType": "Microsoft.Network/networkInterfaces",
     "ResourceGroupName": "rg-inventory-demo",
@@ -196,6 +185,17 @@
     "Kind": null,
     "Tags": "project=AzureInventoryDemo;env=demo;owner=demo",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-inventory-demo/providers/Microsoft.Network/networkInterfaces/nic-vm-demo-app-02"
+  },
+  {
+    "Name": "nic-vm-demo-app-01",
+    "ResourceType": "Microsoft.Network/networkInterfaces",
+    "ResourceGroupName": "rg-inventory-demo",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "project=AzureInventoryDemo;env=demo;owner=demo",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-inventory-demo/providers/Microsoft.Network/networkInterfaces/nic-vm-demo-app-01"
   },
   {
     "Name": "nic-vm-demo-web-01",
@@ -528,17 +528,6 @@
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-nwri-jpe-20260709/providers/Microsoft.Network/virtualNetworks/vnet-nwri-jpe"
   },
   {
-    "Name": "vm-nwri-dst-jpe-nic",
-    "ResourceType": "Microsoft.Network/networkInterfaces",
-    "ResourceGroupName": "rg-nwri-jpe-20260709",
-    "Location": "japaneast",
-    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": null,
-    "Kind": null,
-    "Tags": "purpose=demo;owner=csa;demoTheme=network-watcher-rule-impact;createdBy=GitHubCopilotBrowserAutomation;deleteAfter=2026-07-31",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-nwri-jpe-20260709/providers/Microsoft.Network/networkInterfaces/vm-nwri-dst-jpe-nic"
-  },
-  {
     "Name": "vm-nwri-src-jpe-nic",
     "ResourceType": "Microsoft.Network/networkInterfaces",
     "ResourceGroupName": "rg-nwri-jpe-20260709",
@@ -548,6 +537,17 @@
     "Kind": null,
     "Tags": "purpose=demo;owner=csa;demoTheme=network-watcher-rule-impact;createdBy=GitHubCopilotBrowserAutomation;deleteAfter=2026-07-31",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-nwri-jpe-20260709/providers/Microsoft.Network/networkInterfaces/vm-nwri-src-jpe-nic"
+  },
+  {
+    "Name": "vm-nwri-dst-jpe-nic",
+    "ResourceType": "Microsoft.Network/networkInterfaces",
+    "ResourceGroupName": "rg-nwri-jpe-20260709",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=demo;owner=csa;demoTheme=network-watcher-rule-impact;createdBy=GitHubCopilotBrowserAutomation;deleteAfter=2026-07-31",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-nwri-jpe-20260709/providers/Microsoft.Network/networkInterfaces/vm-nwri-dst-jpe-nic"
   },
   {
     "Name": "vm-nwri-dst-jpe",
@@ -1813,6 +1813,127 @@
     "Kind": null,
     "Tags": "purpose=sre-agent-poc;environment=nonproduction",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-srepoc-agent-jpe/providers/Microsoft.App/agents/sre-srepoc-jpe-6h2ve7"
+  },
+  {
+    "Name": "pip-obo-obojpe1",
+    "ResourceType": "Microsoft.Network/publicIPAddresses",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": "Standard",
+    "Kind": null,
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-obo-obojpe1/providers/Microsoft.Network/publicIPAddresses/pip-obo-obojpe1"
+  },
+  {
+    "Name": "law-obo-obojpe1-okmg56s7n7n3g",
+    "ResourceType": "Microsoft.OperationalInsights/workspaces",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-obo-obojpe1/providers/Microsoft.OperationalInsights/workspaces/law-obo-obojpe1-okmg56s7n7n3g"
+  },
+  {
+    "Name": "nsg-obo-obojpe1",
+    "ResourceType": "Microsoft.Network/networkSecurityGroups",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-obo-obojpe1/providers/Microsoft.Network/networkSecurityGroups/nsg-obo-obojpe1"
+  },
+  {
+    "Name": "nat-obo-obojpe1",
+    "ResourceType": "Microsoft.Network/natGateways",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": "Standard",
+    "Kind": null,
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-obo-obojpe1/providers/Microsoft.Network/natGateways/nat-obo-obojpe1"
+  },
+  {
+    "Name": "dcr-obo-obojpe1",
+    "ResourceType": "Microsoft.Insights/dataCollectionRules",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": "Windows",
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-obo-obojpe1/providers/Microsoft.Insights/dataCollectionRules/dcr-obo-obojpe1"
+  },
+  {
+    "Name": "vnet-obo-obojpe1",
+    "ResourceType": "Microsoft.Network/virtualNetworks",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-obo-obojpe1/providers/Microsoft.Network/virtualNetworks/vnet-obo-obojpe1"
+  },
+  {
+    "Name": "vm-obo-obojpe1-nic",
+    "ResourceType": "Microsoft.Network/networkInterfaces",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-obo-obojpe1/providers/Microsoft.Network/networkInterfaces/vm-obo-obojpe1-nic"
+  },
+  {
+    "Name": "vm-obo-obojpe1",
+    "ResourceType": "Microsoft.Compute/virtualMachines",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-obo-obojpe1/providers/Microsoft.Compute/virtualMachines/vm-obo-obojpe1"
+  },
+  {
+    "Name": "vm-obo-obojpe1-disk-os-01",
+    "ResourceType": "Microsoft.Compute/disks",
+    "ResourceGroupName": "RG-OBO-OBOJPE1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": "StandardSSD_LRS",
+    "Kind": null,
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/RG-OBO-OBOJPE1/providers/Microsoft.Compute/disks/vm-obo-obojpe1-disk-os-01"
+  },
+  {
+    "Name": "vm-obo-obojpe1/AzureMonitorAgent",
+    "ResourceType": "Microsoft.Compute/virtualMachines/extensions",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-obo-obojpe1/providers/Microsoft.Compute/virtualMachines/vm-obo-obojpe1/extensions/AzureMonitorAgent"
+  },
+  {
+    "Name": "vm-obo-obojpe1/MDE.Windows",
+    "ResourceType": "Microsoft.Compute/virtualMachines/extensions",
+    "ResourceGroupName": "RG-OBO-OBOJPE1",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": null,
+    "Tags": "",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/RG-OBO-OBOJPE1/providers/Microsoft.Compute/virtualMachines/vm-obo-obojpe1/extensions/MDE.Windows"
   },
   {
     "Name": "pip-nat-srepoc-6h2ve7",
