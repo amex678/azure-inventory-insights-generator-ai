@@ -1908,9 +1908,9 @@
     "ResourceGroupName": "RG-OBO-OBOJPE1",
     "Location": "japaneast",
     "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
-    "Sku": "StandardSSD_LRS",
+    "Sku": "Standard_LRS",
     "Kind": null,
-    "Tags": "purpose=sre-agent-portal-obo-lab;environment=nonproduction;owner=tamemiya@MngEnvMCAP720509.onmicrosoft.com",
+    "Tags": "",
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/RG-OBO-OBOJPE1/providers/Microsoft.Compute/disks/vm-obo-obojpe1-disk-os-01"
   },
   {
