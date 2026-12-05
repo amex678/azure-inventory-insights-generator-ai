@@ -1,23 +1,5 @@
 [
   {
-    "AssessmentName": "fab4ce6d-77b1-7d24-5206-02b8a774c3c5",
-    "DisplayName": "Update windows_server_2025",
-    "Severity": "High",
-    "Status": "Unhealthy",
-    "StatusCause": null,
-    "StatusDescription": null,
-    "SecurityIssue": "Vulnerability",
-    "SecurityCategories": "Vulnerabilities",
-    "RecommendationCategory": "SoftwareUpdate",
-    "Description": null,
-    "Remediation": null,
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-aib-win2025-demo/providers/Microsoft.Compute/virtualMachines/vm-aib-verify01",
-    "ResourceName": "vm-aib-verify01",
-    "ResourceType": "Microsoft.Compute/virtualMachines",
-    "ResourceGroupName": "rg-aib-win2025-demo",
-    "AssessmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-aib-win2025-demo/providers/Microsoft.Compute/virtualMachines/vm-aib-verify01/providers/Microsoft.Security/assessments/fab4ce6d-77b1-7d24-5206-02b8a774c3c5"
-  },
-  {
     "AssessmentName": "861f54da-31ef-fcb2-2637-658a4edbf4f9",
     "DisplayName": "Update edge_chromium-based",
     "Severity": "High",
