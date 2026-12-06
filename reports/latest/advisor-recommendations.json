@@ -2843,7 +2843,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Subscription",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-05T16:08:01.8559329Z",
+    "LastUpdated": "2026-12-06T06:08:55.7256395Z",
     "RecommendationId": "f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329"
   },
@@ -3713,22 +3713,6 @@
   },
   {
     "Category": "Security",
-    "Impact": "High",
-    "Risk": null,
-    "Problem": "Anti-Virus scans of your EDR are out of 7 days",
-    "Solution": "Anti-Virus scans of your EDR are out of 7 days",
-    "ImpactedField": "Microsoft.Compute/virtualMachines",
-    "ImpactedValue": "vm-obo-obojpe1",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1",
-    "ResourceName": "vm-obo-obojpe1",
-    "ResourceType": "Microsoft.Compute/virtualMachines",
-    "ResourceGroupName": "rg-obo-obojpe1",
-    "LastUpdated": "2026-12-03T07:50:11.0571992Z",
-    "RecommendationId": "23f3f941fd6abed5c0630bb533fea4abfd0cb6867096d8740d871056f503f663",
-    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/23f3f941fd6abed5c0630bb533fea4abfd0cb6867096d8740d871056f503f663"
-  },
-  {
-    "Category": "Security",
     "Impact": "Medium",
     "Risk": null,
     "Problem": "Virtual machines and virtual machine scale sets should have encryption at host enabled",
@@ -3774,22 +3758,6 @@
     "LastUpdated": "2026-12-03T11:01:55.9388617Z",
     "RecommendationId": "063c4a51a473713209aef7bf29e228a2bbe6dd5c13cf626684e94a2cc55e25cb",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-azurestudy-20261125-4ffa6a1/providers/microsoft.keyvault/vaults/kv-azstudy-4ffa6a1/providers/Microsoft.Advisor/recommendations/063c4a51a473713209aef7bf29e228a2bbe6dd5c13cf626684e94a2cc55e25cb"
-  },
-  {
-    "Category": "Security",
-    "Impact": "High",
-    "Risk": null,
-    "Problem": "Anti-Virus component of your EDR uses outdated signatures",
-    "Solution": "Anti-Virus component of your EDR uses outdated signatures",
-    "ImpactedField": "Microsoft.Compute/virtualMachines",
-    "ImpactedValue": "vm-obo-obojpe1",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1",
-    "ResourceName": "vm-obo-obojpe1",
-    "ResourceType": "Microsoft.Compute/virtualMachines",
-    "ResourceGroupName": "rg-obo-obojpe1",
-    "LastUpdated": "2026-12-03T11:07:01.9044646Z",
-    "RecommendationId": "2d85e2ac7e5d0a5e092174a7f4ee5232525aab1521766d665b5d0be69a92f67f",
-    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/2d85e2ac7e5d0a5e092174a7f4ee5232525aab1521766d665b5d0be69a92f67f"
   },
   {
     "Category": "Security",
