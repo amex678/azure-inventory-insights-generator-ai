@@ -2843,7 +2843,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Subscription",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-05T09:08:34.8309631Z",
+    "LastUpdated": "2026-12-05T16:08:01.8559329Z",
     "RecommendationId": "f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329"
   },
