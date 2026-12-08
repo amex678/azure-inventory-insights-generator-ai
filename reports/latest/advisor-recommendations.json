@@ -1611,7 +1611,7 @@
     "ResourceName": "vm-amig-appl-001",
     "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
     "ResourceGroupName": "rg-migrate-demo-je-001",
-    "LastUpdated": "2026-12-08T07:56:05.7518678Z",
+    "LastUpdated": "2026-12-08T19:55:04.7550606Z",
     "RecommendationId": "5e91679eef9679e15dab85103d846eb63d76b2857d93dd11ef5960e9de46f3e7",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-migrate-demo-je-001/providers/microsoft.compute/virtualmachines/vm-amig-appl-001/providers/Microsoft.Advisor/recommendations/5e91679eef9679e15dab85103d846eb63d76b2857d93dd11ef5960e9de46f3e7"
   },
@@ -1627,7 +1627,7 @@
     "ResourceName": "vm-amig-win-001",
     "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
     "ResourceGroupName": "rg-migrate-demo-je-001",
-    "LastUpdated": "2026-12-08T07:56:22.4619393Z",
+    "LastUpdated": "2026-12-08T19:56:03.1998501Z",
     "RecommendationId": "e00b3ea48c222a4288756b4025d1433752d02e8e6e05b1902ae4333b21ed6c3c",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-migrate-demo-je-001/providers/microsoft.compute/virtualmachines/vm-amig-win-001/providers/Microsoft.Advisor/recommendations/e00b3ea48c222a4288756b4025d1433752d02e8e6e05b1902ae4333b21ed6c3c"
   },
@@ -2843,7 +2843,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Subscription",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-08T05:08:12.3328183Z",
+    "LastUpdated": "2026-12-08T21:08:10.4317813Z",
     "RecommendationId": "f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329"
   },
@@ -3643,7 +3643,7 @@
     "ResourceName": "vm-obo-obojpe1",
     "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
     "ResourceGroupName": "rg-obo-obojpe1",
-    "LastUpdated": "2026-12-08T07:56:06.43611Z",
+    "LastUpdated": "2026-12-08T19:56:11.6969356Z",
     "RecommendationId": "69b904c23821cb68608b2280a67f7b9b023fd77c5afef59862b6c658c3f1bb29",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/69b904c23821cb68608b2280a67f7b9b023fd77c5afef59862b6c658c3f1bb29"
   },
