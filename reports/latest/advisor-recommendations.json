@@ -337,6 +337,22 @@
   },
   {
     "Category": "HighAvailability",
+    "Impact": "Low",
+    "Risk": null,
+    "Problem": "Convert Standard to Premium disk for higher uptime",
+    "Solution": "Convert Standard to Premium disk for higher uptime",
+    "ImpactedField": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
+    "ImpactedValue": "vm-demo-app-01",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-inventory-demo/providers/microsoft.compute/virtualmachines/vm-demo-app-01",
+    "ResourceName": "vm-demo-app-01",
+    "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
+    "ResourceGroupName": "rg-inventory-demo",
+    "LastUpdated": "2026-12-10T18:11:40.1537582Z",
+    "RecommendationId": "8fde73fac91bba179251c8120a91666836079d55fd10e485553d9abf1212c93b",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-inventory-demo/providers/microsoft.compute/virtualmachines/vm-demo-app-01/providers/Microsoft.Advisor/recommendations/8fde73fac91bba179251c8120a91666836079d55fd10e485553d9abf1212c93b"
+  },
+  {
+    "Category": "HighAvailability",
     "Impact": "Medium",
     "Risk": null,
     "Problem": "Migrate workload to Virtual Machine Scale Sets Flex",
@@ -2843,7 +2859,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Subscription",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-09T22:08:35.8078452Z",
+    "LastUpdated": "2026-12-10T13:08:05.786061Z",
     "RecommendationId": "f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329"
   },
