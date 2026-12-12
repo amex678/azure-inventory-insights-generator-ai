@@ -36,6 +36,24 @@
     "AssessmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-inventory-demo/providers/microsoft.compute/virtualmachines/vm-demo-app-01/providers/Microsoft.Security/assessments/4f372c6b-6789-7e73-e4f2-ff1c0ee058ed"
   },
   {
+    "AssessmentName": "15d3bb06-8275-3d91-771d-80833314e09a",
+    "DisplayName": "Update libpopt0",
+    "Severity": "Medium",
+    "Status": "Unhealthy",
+    "StatusCause": null,
+    "StatusDescription": null,
+    "SecurityIssue": "BestPractices",
+    "SecurityCategories": "Misconfigurations",
+    "RecommendationCategory": "SystemUpdate",
+    "Description": null,
+    "Remediation": null,
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/RG-INVENTORY-DEMO/providers/Microsoft.Compute/virtualMachines/vm-demo-app-01",
+    "ResourceName": "vm-demo-app-01",
+    "ResourceType": "Microsoft.Compute/virtualMachines",
+    "ResourceGroupName": "RG-INVENTORY-DEMO",
+    "AssessmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/RG-INVENTORY-DEMO/providers/Microsoft.Compute/virtualMachines/vm-demo-app-01/providers/Microsoft.Security/assessments/15d3bb06-8275-3d91-771d-80833314e09a"
+  },
+  {
     "AssessmentName": "a8723f58-c733-d6df-3c03-edba3776247a",
     "DisplayName": "Update apt",
     "Severity": "Medium",
@@ -8013,7 +8031,7 @@
     "AssessmentName": "aafa7d27-01ae-40c6-a56c-1d0ef04b1d71",
     "DisplayName": "Anti-Virus component of your EDR uses outdated signatures",
     "Severity": "High",
-    "Status": "Unhealthy",
+    "Status": "Healthy",
     "StatusCause": null,
     "StatusDescription": null,
     "SecurityIssue": "BestPractices",
