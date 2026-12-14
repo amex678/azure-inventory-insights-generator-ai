@@ -1152,22 +1152,6 @@
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-pw-ops-dev-jpe-27161/providers/microsoft.compute/virtualmachines/vm-pw-ops-dev-jpw-27161/providers/Microsoft.Advisor/recommendations/77ae39b38ab493a4d19207b925abdb292d48234131c25dfaadb31eae8ed0c17b"
   },
   {
-    "Category": "HighAvailability",
-    "Impact": "Medium",
-    "Risk": null,
-    "Problem": "Migrate Standard HDD OS Disks to SSD",
-    "Solution": "Migrate Standard HDD OS Disks to SSD",
-    "ImpactedField": "Microsoft.Compute/disks",
-    "ImpactedValue": "vm-pw-ops-dev-jpw-27161_osdisk_1_d208705db396475a997b7edc60a576f9",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-pw-ops-dev-jpe-27161/providers/microsoft.compute/disks/vm-pw-ops-dev-jpw-27161_osdisk_1_d208705db396475a997b7edc60a576f9",
-    "ResourceName": "vm-pw-ops-dev-jpw-27161_osdisk_1_d208705db396475a997b7edc60a576f9",
-    "ResourceType": "Microsoft.Compute/disks",
-    "ResourceGroupName": "rg-pw-ops-dev-jpe-27161",
-    "LastUpdated": "2026-12-03T21:49:39.5933814Z",
-    "RecommendationId": "091474a3a01853bab7a25ae10ae9c13e8cfdeaf0caff8506fcf21f10495f4ff8",
-    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-pw-ops-dev-jpe-27161/providers/microsoft.compute/disks/vm-pw-ops-dev-jpw-27161_osdisk_1_d208705db396475a997b7edc60a576f9/providers/Microsoft.Advisor/recommendations/091474a3a01853bab7a25ae10ae9c13e8cfdeaf0caff8506fcf21f10495f4ff8"
-  },
-  {
     "Category": "Security",
     "Impact": "Low",
     "Risk": null,
@@ -2859,7 +2843,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Subscription",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-13T07:08:35.6553587Z",
+    "LastUpdated": "2026-12-13T22:09:11.7965263Z",
     "RecommendationId": "f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329"
   },
@@ -3729,6 +3713,22 @@
   },
   {
     "Category": "Security",
+    "Impact": "High",
+    "Risk": null,
+    "Problem": "Anti-Virus scans of your EDR are out of 7 days",
+    "Solution": "Anti-Virus scans of your EDR are out of 7 days",
+    "ImpactedField": "Microsoft.Compute/virtualMachines",
+    "ImpactedValue": "vm-obo-obojpe1",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1",
+    "ResourceName": "vm-obo-obojpe1",
+    "ResourceType": "Microsoft.Compute/virtualMachines",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "LastUpdated": "2026-12-13T19:36:13.4168487Z",
+    "RecommendationId": "23f3f941fd6abed5c0630bb533fea4abfd0cb6867096d8740d871056f503f663",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/23f3f941fd6abed5c0630bb533fea4abfd0cb6867096d8740d871056f503f663"
+  },
+  {
+    "Category": "Security",
     "Impact": "Medium",
     "Risk": null,
     "Problem": "Virtual machines and virtual machine scale sets should have encryption at host enabled",
@@ -3774,6 +3774,22 @@
     "LastUpdated": "2026-12-03T11:01:55.9388617Z",
     "RecommendationId": "063c4a51a473713209aef7bf29e228a2bbe6dd5c13cf626684e94a2cc55e25cb",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-azurestudy-20261125-4ffa6a1/providers/microsoft.keyvault/vaults/kv-azstudy-4ffa6a1/providers/Microsoft.Advisor/recommendations/063c4a51a473713209aef7bf29e228a2bbe6dd5c13cf626684e94a2cc55e25cb"
+  },
+  {
+    "Category": "Security",
+    "Impact": "High",
+    "Risk": null,
+    "Problem": "Anti-Virus component of your EDR uses outdated signatures",
+    "Solution": "Anti-Virus component of your EDR uses outdated signatures",
+    "ImpactedField": "Microsoft.Compute/virtualMachines",
+    "ImpactedValue": "vm-obo-obojpe1",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1",
+    "ResourceName": "vm-obo-obojpe1",
+    "ResourceType": "Microsoft.Compute/virtualMachines",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "LastUpdated": "2026-12-13T22:55:02.4693226Z",
+    "RecommendationId": "2d85e2ac7e5d0a5e092174a7f4ee5232525aab1521766d665b5d0be69a92f67f",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/2d85e2ac7e5d0a5e092174a7f4ee5232525aab1521766d665b5d0be69a92f67f"
   },
   {
     "Category": "Security",
@@ -4043,7 +4059,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Microsoft.Subscriptions/subscriptions",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-13T10:18:06.6849332Z",
+    "LastUpdated": "2026-12-13T21:32:27.7257046Z",
     "RecommendationId": "662fde4cf1a376755a876d6f452ae80bac188d4fee07ae3328d74c4b3d6465bc",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/662fde4cf1a376755a876d6f452ae80bac188d4fee07ae3328d74c4b3d6465bc"
   },
@@ -4059,7 +4075,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Microsoft.Subscriptions/subscriptions",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-13T10:17:24.9014385Z",
+    "LastUpdated": "2026-12-13T21:33:13.5995167Z",
     "RecommendationId": "75ec505d666cb6e54b9f3bebf1ea7ca1101912b8fead9ef9886cd3509ea77e81",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/75ec505d666cb6e54b9f3bebf1ea7ca1101912b8fead9ef9886cd3509ea77e81"
   },
@@ -4075,7 +4091,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Microsoft.Subscriptions/subscriptions",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-13T10:17:54.2497137Z",
+    "LastUpdated": "2026-12-13T21:33:13.5994281Z",
     "RecommendationId": "f2a219814314b165d9dded8df2fa2364878a1ff04b46471460de20e54eef6a21",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f2a219814314b165d9dded8df2fa2364878a1ff04b46471460de20e54eef6a21"
   },
@@ -4091,7 +4107,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Microsoft.Subscriptions/subscriptions",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-13T10:17:44.1532831Z",
+    "LastUpdated": "2026-12-13T21:32:21.1820667Z",
     "RecommendationId": "73f469a1a5be9631cff0bb9fccb087c8936b31972499413b4b4ae354e857f843",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/73f469a1a5be9631cff0bb9fccb087c8936b31972499413b4b4ae354e857f843"
   }

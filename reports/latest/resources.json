@@ -1969,6 +1969,17 @@
     "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/ZonalMove-MC-RG-japaneast/providers/Microsoft.Migrate/moveCollections/ZonalMove-MC-0a0d7631-73b2-403d-9341-7b27d5cb4989"
   },
   {
+    "Name": "EF6919B2-1FFB-470E-A66E-2A9339EB6D3E",
+    "ResourceType": "microsoft.insights/workbooks",
+    "ResourceGroupName": "rg-inventory-demo",
+    "Location": "japaneast",
+    "SubscriptionId": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "Sku": null,
+    "Kind": "shared",
+    "Tags": "hidden-title=20261214-test",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/rg-inventory-demo/providers/microsoft.insights/workbooks/EF6919B2-1FFB-470E-A66E-2A9339EB6D3E"
+  },
+  {
     "Name": "pip-nat-srepoc-6h2ve7",
     "ResourceType": "Microsoft.Network/publicIPAddresses",
     "ResourceGroupName": "rg-srepoc-workload-aue",
