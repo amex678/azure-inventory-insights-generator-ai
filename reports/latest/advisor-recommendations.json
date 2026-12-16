@@ -1136,6 +1136,22 @@
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-pw-ops-dev-jpe-27161/providers/microsoft.compute/virtualmachines/vm-pw-ops-dev-jpw-27161/providers/Microsoft.Advisor/recommendations/77ae39b38ab493a4d19207b925abdb292d48234131c25dfaadb31eae8ed0c17b"
   },
   {
+    "Category": "HighAvailability",
+    "Impact": "Medium",
+    "Risk": null,
+    "Problem": "Migrate Standard HDD OS Disks to SSD",
+    "Solution": "Migrate Standard HDD OS Disks to SSD",
+    "ImpactedField": "Microsoft.Compute/disks",
+    "ImpactedValue": "vm-pw-ops-dev-jpw-27161_osdisk_1_d208705db396475a997b7edc60a576f9",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-pw-ops-dev-jpe-27161/providers/microsoft.compute/disks/vm-pw-ops-dev-jpw-27161_osdisk_1_d208705db396475a997b7edc60a576f9",
+    "ResourceName": "vm-pw-ops-dev-jpw-27161_osdisk_1_d208705db396475a997b7edc60a576f9",
+    "ResourceType": "Microsoft.Compute/disks",
+    "ResourceGroupName": "rg-pw-ops-dev-jpe-27161",
+    "LastUpdated": "2026-12-15T10:35:00.9026003Z",
+    "RecommendationId": "091474a3a01853bab7a25ae10ae9c13e8cfdeaf0caff8506fcf21f10495f4ff8",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-pw-ops-dev-jpe-27161/providers/microsoft.compute/disks/vm-pw-ops-dev-jpw-27161_osdisk_1_d208705db396475a997b7edc60a576f9/providers/Microsoft.Advisor/recommendations/091474a3a01853bab7a25ae10ae9c13e8cfdeaf0caff8506fcf21f10495f4ff8"
+  },
+  {
     "Category": "Security",
     "Impact": "Low",
     "Risk": null,
@@ -1595,7 +1611,7 @@
     "ResourceName": "vm-amig-appl-001",
     "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
     "ResourceGroupName": "rg-migrate-demo-je-001",
-    "LastUpdated": "2026-12-14T20:00:51.9905148Z",
+    "LastUpdated": "2026-12-15T19:57:48.0964591Z",
     "RecommendationId": "5e91679eef9679e15dab85103d846eb63d76b2857d93dd11ef5960e9de46f3e7",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-migrate-demo-je-001/providers/microsoft.compute/virtualmachines/vm-amig-appl-001/providers/Microsoft.Advisor/recommendations/5e91679eef9679e15dab85103d846eb63d76b2857d93dd11ef5960e9de46f3e7"
   },
@@ -1611,7 +1627,7 @@
     "ResourceName": "vm-amig-win-001",
     "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
     "ResourceGroupName": "rg-migrate-demo-je-001",
-    "LastUpdated": "2026-12-14T19:58:41.1306604Z",
+    "LastUpdated": "2026-12-15T19:58:31.3505512Z",
     "RecommendationId": "e00b3ea48c222a4288756b4025d1433752d02e8e6e05b1902ae4333b21ed6c3c",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-migrate-demo-je-001/providers/microsoft.compute/virtualmachines/vm-amig-win-001/providers/Microsoft.Advisor/recommendations/e00b3ea48c222a4288756b4025d1433752d02e8e6e05b1902ae4333b21ed6c3c"
   },
@@ -2827,7 +2843,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Subscription",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-15T00:08:45.1030613Z",
+    "LastUpdated": "2026-12-16T01:08:39.7784961Z",
     "RecommendationId": "f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329"
   },
@@ -3038,6 +3054,22 @@
     "LastUpdated": "2026-12-03T20:58:08.3917508Z",
     "RecommendationId": "38ea87b7fa645816c74d091e43c09402a0386a490ea971246b1875b9a0219148",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-sso-poc-jpw-20261021/providers/microsoft.web/serverfarms/sso-poc-plan-xavlfqq6/providers/Microsoft.Advisor/recommendations/38ea87b7fa645816c74d091e43c09402a0386a490ea971246b1875b9a0219148"
+  },
+  {
+    "Category": "HighAvailability",
+    "Impact": "Low",
+    "Risk": null,
+    "Problem": "Convert Standard to Premium disk for higher uptime",
+    "Solution": "Convert Standard to Premium disk for higher uptime",
+    "ImpactedField": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
+    "ImpactedValue": "vm-aib-verify01",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-aib-win2025-demo/providers/microsoft.compute/virtualmachines/vm-aib-verify01",
+    "ResourceName": "vm-aib-verify01",
+    "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
+    "ResourceGroupName": "rg-aib-win2025-demo",
+    "LastUpdated": "2026-12-15T19:23:47.7227747Z",
+    "RecommendationId": "29f7a7e82b0eb09f8c9a441041ddb4db88f2c15d50ab1b5df7213b735d4b2a87",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-aib-win2025-demo/providers/microsoft.compute/virtualmachines/vm-aib-verify01/providers/Microsoft.Advisor/recommendations/29f7a7e82b0eb09f8c9a441041ddb4db88f2c15d50ab1b5df7213b735d4b2a87"
   },
   {
     "Category": "HighAvailability",
@@ -3627,7 +3659,7 @@
     "ResourceName": "vm-obo-obojpe1",
     "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
     "ResourceGroupName": "rg-obo-obojpe1",
-    "LastUpdated": "2026-12-14T20:01:06.374363Z",
+    "LastUpdated": "2026-12-15T19:58:22.7238038Z",
     "RecommendationId": "69b904c23821cb68608b2280a67f7b9b023fd77c5afef59862b6c658c3f1bb29",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/69b904c23821cb68608b2280a67f7b9b023fd77c5afef59862b6c658c3f1bb29"
   },
@@ -3936,6 +3968,22 @@
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/a91225127bb7c68175bebe61e8a207a3ace339c6421ca23b76aa63e45da7176b"
   },
   {
+    "Category": "Cost",
+    "Impact": "High",
+    "Risk": null,
+    "Problem": "Consider virtual machine reserved instance to save over the on-demand costs",
+    "Solution": "Consider virtual machine reserved instance to save over the on-demand costs",
+    "ImpactedField": "Microsoft.Subscriptions/subscriptions",
+    "ImpactedValue": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "ResourceType": "Microsoft.Subscriptions/subscriptions",
+    "ResourceGroupName": "",
+    "LastUpdated": "2026-12-15T22:11:44.4295432Z",
+    "RecommendationId": "e7fb51e3f9a7928fc0399faf1b60bddecd8dd9aaf6f670a9174b943e2480911b",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/e7fb51e3f9a7928fc0399faf1b60bddecd8dd9aaf6f670a9174b943e2480911b"
+  },
+  {
     "Category": "Security",
     "Impact": "Medium",
     "Risk": null,
@@ -3966,38 +4014,6 @@
     "LastUpdated": "2026-12-05T01:39:43.7202137Z",
     "RecommendationId": "fd0cb7aa70672b98e67d699da9eb9d543daf3217d12ed8cb52b39ee994311556",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-mzcp-netpol-poc-jpe/providers/microsoft.network/virtualnetworks/vnet-mzcp-netpol-poc-jpe/subnets/snet-create-probe-no-nsg/providers/Microsoft.Advisor/recommendations/fd0cb7aa70672b98e67d699da9eb9d543daf3217d12ed8cb52b39ee994311556"
-  },
-  {
-    "Category": "Security",
-    "Impact": "High",
-    "Risk": null,
-    "Problem": "Anti-Virus scans of your EDR are out of 7 days",
-    "Solution": "Anti-Virus scans of your EDR are out of 7 days",
-    "ImpactedField": "Microsoft.Compute/virtualMachines",
-    "ImpactedValue": "vm-demo-app-01",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-inventory-demo/providers/microsoft.compute/virtualmachines/vm-demo-app-01",
-    "ResourceName": "vm-demo-app-01",
-    "ResourceType": "Microsoft.Compute/virtualMachines",
-    "ResourceGroupName": "rg-inventory-demo",
-    "LastUpdated": "2026-12-10T19:30:01.8581032Z",
-    "RecommendationId": "c992b4740a82fa3ed0b81dc29e21c83a0ed02ced25a922077a5ab85b290b28c0",
-    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-inventory-demo/providers/microsoft.compute/virtualmachines/vm-demo-app-01/providers/Microsoft.Advisor/recommendations/c992b4740a82fa3ed0b81dc29e21c83a0ed02ced25a922077a5ab85b290b28c0"
-  },
-  {
-    "Category": "Security",
-    "Impact": "High",
-    "Risk": null,
-    "Problem": "Anti-Virus component in your EDR is off or partially configured",
-    "Solution": "Anti-Virus component in your EDR is off or partially configured",
-    "ImpactedField": "Microsoft.Compute/virtualMachines",
-    "ImpactedValue": "vm-demo-app-01",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-inventory-demo/providers/microsoft.compute/virtualmachines/vm-demo-app-01",
-    "ResourceName": "vm-demo-app-01",
-    "ResourceType": "Microsoft.Compute/virtualMachines",
-    "ResourceGroupName": "rg-inventory-demo",
-    "LastUpdated": "2026-12-10T23:49:50.5345843Z",
-    "RecommendationId": "ddf283a258345331a0bdc5bca0ee01a6c82c3d5f26966c92cfc332f836ddcd71",
-    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-inventory-demo/providers/microsoft.compute/virtualmachines/vm-demo-app-01/providers/Microsoft.Advisor/recommendations/ddf283a258345331a0bdc5bca0ee01a6c82c3d5f26966c92cfc332f836ddcd71"
   },
   {
     "Category": "Cost",
@@ -4059,7 +4075,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Microsoft.Subscriptions/subscriptions",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-14T21:36:32.273471Z",
+    "LastUpdated": "2026-12-15T09:30:44.3239337Z",
     "RecommendationId": "f2a219814314b165d9dded8df2fa2364878a1ff04b46471460de20e54eef6a21",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f2a219814314b165d9dded8df2fa2364878a1ff04b46471460de20e54eef6a21"
   },
@@ -4075,8 +4091,24 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Microsoft.Subscriptions/subscriptions",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-14T21:36:44.505895Z",
+    "LastUpdated": "2026-12-15T09:31:12.9275111Z",
     "RecommendationId": "73f469a1a5be9631cff0bb9fccb087c8936b31972499413b4b4ae354e857f843",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/73f469a1a5be9631cff0bb9fccb087c8936b31972499413b4b4ae354e857f843"
+  },
+  {
+    "Category": "Cost",
+    "Impact": "High",
+    "Risk": null,
+    "Problem": "Consider virtual machine reserved instance to save over the on-demand costs",
+    "Solution": "Consider virtual machine reserved instance to save over the on-demand costs",
+    "ImpactedField": "Microsoft.Subscriptions/subscriptions",
+    "ImpactedValue": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
+    "ResourceType": "Microsoft.Subscriptions/subscriptions",
+    "ResourceGroupName": "",
+    "LastUpdated": "2026-12-15T22:15:29.0159348Z",
+    "RecommendationId": "110a04435fda3421e9c266452bf8166c91e9410ae2c9ff680c9d73aaa1b49076",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/110a04435fda3421e9c266452bf8166c91e9410ae2c9ff680c9d73aaa1b49076"
   }
 ]
