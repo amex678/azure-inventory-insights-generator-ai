@@ -4142,5 +4142,37 @@
     "LastUpdated": "2026-12-18T13:21:44.7710882Z",
     "RecommendationId": "971bc122bef47c0da3dc481eefd4b0d4a3a6e74015e620b533a7858cf4f22e92",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/971bc122bef47c0da3dc481eefd4b0d4a3a6e74015e620b533a7858cf4f22e92"
+  },
+  {
+    "Category": "OperationalExcellence",
+    "Impact": "Medium",
+    "Risk": null,
+    "Problem": "Enable VM Insights for virtual machines",
+    "Solution": "Enable VM Insights for virtual machines",
+    "ImpactedField": "Microsoft.Compute/virtualMachines",
+    "ImpactedValue": "vm-netpol-a",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-mzcp-netpol-poc-jpe/providers/microsoft.compute/virtualmachines/vm-netpol-a",
+    "ResourceName": "vm-netpol-a",
+    "ResourceType": "Microsoft.Compute/virtualMachines",
+    "ResourceGroupName": "rg-mzcp-netpol-poc-jpe",
+    "LastUpdated": "2026-12-18T16:17:23.8311482Z",
+    "RecommendationId": "3dc490401c7dd12d0f0a63c0d9e0806f5e9ae29d65e0d7acd2ac368af4e31144",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-mzcp-netpol-poc-jpe/providers/microsoft.compute/virtualmachines/vm-netpol-a/providers/Microsoft.Advisor/recommendations/3dc490401c7dd12d0f0a63c0d9e0806f5e9ae29d65e0d7acd2ac368af4e31144"
+  },
+  {
+    "Category": "HighAvailability",
+    "Impact": "High",
+    "Risk": null,
+    "Problem": "Enable virtual machine replication to protect applications from regional outage",
+    "Solution": "Enable virtual machine replication to protect applications from regional outage",
+    "ImpactedField": "Microsoft.Compute/virtualMachines",
+    "ImpactedValue": "vm-srepoc-6h2ve7",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-srepoc-workload-aue/providers/microsoft.compute/virtualmachines/vm-srepoc-6h2ve7",
+    "ResourceName": "vm-srepoc-6h2ve7",
+    "ResourceType": "Microsoft.Compute/virtualMachines",
+    "ResourceGroupName": "rg-srepoc-workload-aue",
+    "LastUpdated": "2026-12-18T17:09:19.0994331Z",
+    "RecommendationId": "0f05f3a230f3c2dc84ce298f9dceb1bdabb38553f4c794939d133fcdbf7e2ab2",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-srepoc-workload-aue/providers/microsoft.compute/virtualmachines/vm-srepoc-6h2ve7/providers/Microsoft.Advisor/recommendations/0f05f3a230f3c2dc84ce298f9dceb1bdabb38553f4c794939d133fcdbf7e2ab2"
   }
 ]
