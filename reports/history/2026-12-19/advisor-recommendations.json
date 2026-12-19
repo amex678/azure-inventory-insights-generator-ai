@@ -2843,7 +2843,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Subscription",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-19T00:08:37.3869599Z",
+    "LastUpdated": "2026-12-19T18:08:40.1151655Z",
     "RecommendationId": "f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329"
   },
@@ -3054,22 +3054,6 @@
     "LastUpdated": "2026-12-03T20:58:08.3917508Z",
     "RecommendationId": "38ea87b7fa645816c74d091e43c09402a0386a490ea971246b1875b9a0219148",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-sso-poc-jpw-20261021/providers/microsoft.web/serverfarms/sso-poc-plan-xavlfqq6/providers/Microsoft.Advisor/recommendations/38ea87b7fa645816c74d091e43c09402a0386a490ea971246b1875b9a0219148"
-  },
-  {
-    "Category": "HighAvailability",
-    "Impact": "Low",
-    "Risk": null,
-    "Problem": "Convert Standard to Premium disk for higher uptime",
-    "Solution": "Convert Standard to Premium disk for higher uptime",
-    "ImpactedField": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
-    "ImpactedValue": "vm-aib-verify01",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-aib-win2025-demo/providers/microsoft.compute/virtualmachines/vm-aib-verify01",
-    "ResourceName": "vm-aib-verify01",
-    "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
-    "ResourceGroupName": "rg-aib-win2025-demo",
-    "LastUpdated": "2026-12-15T19:23:47.7227747Z",
-    "RecommendationId": "29f7a7e82b0eb09f8c9a441041ddb4db88f2c15d50ab1b5df7213b735d4b2a87",
-    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-aib-win2025-demo/providers/microsoft.compute/virtualmachines/vm-aib-verify01/providers/Microsoft.Advisor/recommendations/29f7a7e82b0eb09f8c9a441041ddb4db88f2c15d50ab1b5df7213b735d4b2a87"
   },
   {
     "Category": "HighAvailability",
