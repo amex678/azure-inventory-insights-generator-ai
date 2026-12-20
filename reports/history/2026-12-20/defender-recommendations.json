@@ -108,24 +108,6 @@
     "AssessmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/RG-OBO-OBOJPE1/providers/Microsoft.Compute/virtualMachines/vm-obo-obojpe1/providers/Microsoft.Security/assessments/861f54da-31ef-fcb2-2637-658a4edbf4f9"
   },
   {
-    "AssessmentName": "db8e1bf6-325c-176b-afc9-1ba8e4dcfa3f",
-    "DisplayName": "Update windows_server_2022",
-    "Severity": "High",
-    "Status": "Unhealthy",
-    "StatusCause": null,
-    "StatusDescription": null,
-    "SecurityIssue": "Vulnerability",
-    "SecurityCategories": "Vulnerabilities",
-    "RecommendationCategory": "SoftwareUpdate",
-    "Description": null,
-    "Remediation": null,
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/RG-OBO-OBOJPE1/providers/Microsoft.Compute/virtualMachines/vm-obo-obojpe1",
-    "ResourceName": "vm-obo-obojpe1",
-    "ResourceType": "Microsoft.Compute/virtualMachines",
-    "ResourceGroupName": "RG-OBO-OBOJPE1",
-    "AssessmentId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourceGroups/RG-OBO-OBOJPE1/providers/Microsoft.Compute/virtualMachines/vm-obo-obojpe1/providers/Microsoft.Security/assessments/db8e1bf6-325c-176b-afc9-1ba8e4dcfa3f"
-  },
-  {
     "AssessmentName": "6817a0fa-26a9-88a4-acd0-2e830a13c696",
     "DisplayName": "Update 2026-12 .NET Framework Security Update (KB5137282)",
     "Severity": "Medium",
