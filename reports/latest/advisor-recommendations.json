@@ -1611,7 +1611,7 @@
     "ResourceName": "vm-amig-appl-001",
     "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
     "ResourceGroupName": "rg-migrate-demo-je-001",
-    "LastUpdated": "2026-12-23T07:57:15.9422886Z",
+    "LastUpdated": "2026-12-23T19:59:37.4144833Z",
     "RecommendationId": "5e91679eef9679e15dab85103d846eb63d76b2857d93dd11ef5960e9de46f3e7",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-migrate-demo-je-001/providers/microsoft.compute/virtualmachines/vm-amig-appl-001/providers/Microsoft.Advisor/recommendations/5e91679eef9679e15dab85103d846eb63d76b2857d93dd11ef5960e9de46f3e7"
   },
@@ -1627,7 +1627,7 @@
     "ResourceName": "vm-amig-win-001",
     "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
     "ResourceGroupName": "rg-migrate-demo-je-001",
-    "LastUpdated": "2026-12-23T07:56:24.0707171Z",
+    "LastUpdated": "2026-12-23T20:00:04.4393681Z",
     "RecommendationId": "e00b3ea48c222a4288756b4025d1433752d02e8e6e05b1902ae4333b21ed6c3c",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-migrate-demo-je-001/providers/microsoft.compute/virtualmachines/vm-amig-win-001/providers/Microsoft.Advisor/recommendations/e00b3ea48c222a4288756b4025d1433752d02e8e6e05b1902ae4333b21ed6c3c"
   },
@@ -2843,7 +2843,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Subscription",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-23T16:08:24.2851527Z",
+    "LastUpdated": "2026-12-23T22:46:37.6650739Z",
     "RecommendationId": "f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329"
   },
@@ -3643,7 +3643,7 @@
     "ResourceName": "vm-obo-obojpe1",
     "ResourceType": "MICROSOFT.COMPUTE/VIRTUALMACHINES",
     "ResourceGroupName": "rg-obo-obojpe1",
-    "LastUpdated": "2026-12-23T07:55:48.8228031Z",
+    "LastUpdated": "2026-12-23T20:00:12.1267993Z",
     "RecommendationId": "69b904c23821cb68608b2280a67f7b9b023fd77c5afef59862b6c658c3f1bb29",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/69b904c23821cb68608b2280a67f7b9b023fd77c5afef59862b6c658c3f1bb29"
   },
@@ -4030,22 +4030,6 @@
     "LastUpdated": "2026-12-18T17:09:19.0994331Z",
     "RecommendationId": "0f05f3a230f3c2dc84ce298f9dceb1bdabb38553f4c794939d133fcdbf7e2ab2",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-srepoc-workload-aue/providers/microsoft.compute/virtualmachines/vm-srepoc-6h2ve7/providers/Microsoft.Advisor/recommendations/0f05f3a230f3c2dc84ce298f9dceb1bdabb38553f4c794939d133fcdbf7e2ab2"
-  },
-  {
-    "Category": "HighAvailability",
-    "Impact": "High",
-    "Risk": null,
-    "Problem": "Use Availability zones for better resiliency and availability",
-    "Solution": "Use Availability zones for better resiliency and availability",
-    "ImpactedField": "Microsoft.Compute/virtualMachines",
-    "ImpactedValue": "vm-demo-app-01",
-    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-inventory-demo/providers/microsoft.compute/virtualmachines/vm-demo-app-01",
-    "ResourceName": "vm-demo-app-01",
-    "ResourceType": "Microsoft.Compute/virtualMachines",
-    "ResourceGroupName": "rg-inventory-demo",
-    "LastUpdated": "2026-12-19T20:39:03.0826228Z",
-    "RecommendationId": "3d0b6408debec119e2a5008677b1429824c1a62d1bdae1592ce0e3562c5ceba8",
-    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-inventory-demo/providers/microsoft.compute/virtualmachines/vm-demo-app-01/providers/Microsoft.Advisor/recommendations/3d0b6408debec119e2a5008677b1429824c1a62d1bdae1592ce0e3562c5ceba8"
   },
   {
     "Category": "HighAvailability",
