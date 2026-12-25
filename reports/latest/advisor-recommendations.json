@@ -2843,7 +2843,7 @@
     "ResourceName": "1acecba7-23bd-4d4d-9770-0b11998514dc",
     "ResourceType": "Subscription",
     "ResourceGroupName": "",
-    "LastUpdated": "2026-12-24T14:08:43.8778753Z",
+    "LastUpdated": "2026-12-24T18:08:57.9438065Z",
     "RecommendationId": "f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/providers/Microsoft.Advisor/recommendations/f5183a0038caaa4429ad7f01f8103ecb3dca952892bef8dca0a15aefc1ee0329"
   },
@@ -3166,6 +3166,22 @@
     "LastUpdated": "2026-12-03T14:14:28.530418Z",
     "RecommendationId": "f282bffcbef89f5aaf97ee366a87c3a2574839539bef540003f79643bd39dc3d",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-sso-poc-jpw-20261021/providers/microsoft.web/sites/sso-poc-oidc-xavlfqq6/providers/Microsoft.Advisor/recommendations/f282bffcbef89f5aaf97ee366a87c3a2574839539bef540003f79643bd39dc3d"
+  },
+  {
+    "Category": "HighAvailability",
+    "Impact": "High",
+    "Risk": null,
+    "Problem": "Use Availability zones for better resiliency and availability",
+    "Solution": "Use Availability zones for better resiliency and availability",
+    "ImpactedField": "Microsoft.Compute/virtualMachines",
+    "ImpactedValue": "vm-aib-verify01",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-aib-win2025-demo/providers/microsoft.compute/virtualmachines/vm-aib-verify01",
+    "ResourceName": "vm-aib-verify01",
+    "ResourceType": "Microsoft.Compute/virtualMachines",
+    "ResourceGroupName": "rg-aib-win2025-demo",
+    "LastUpdated": "2026-12-24T21:18:21.6547326Z",
+    "RecommendationId": "57babeaeed2c083694d12478d3ace1c0660f85d4e78ecdabc54cb316f3374f53",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-aib-win2025-demo/providers/microsoft.compute/virtualmachines/vm-aib-verify01/providers/Microsoft.Advisor/recommendations/57babeaeed2c083694d12478d3ace1c0660f85d4e78ecdabc54cb316f3374f53"
   },
   {
     "Category": "Security",
@@ -4270,5 +4286,21 @@
     "LastUpdated": "2026-12-22T02:50:03.442843Z",
     "RecommendationId": "f51ee24929752fb9c2cf82b92f3bdc649d3f44188dffb5e57df7f0d551092fce",
     "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-nwri-jpe-20260709/providers/microsoft.compute/virtualmachines/vm-nwri-src-jpe/providers/Microsoft.Advisor/recommendations/f51ee24929752fb9c2cf82b92f3bdc649d3f44188dffb5e57df7f0d551092fce"
+  },
+  {
+    "Category": "HighAvailability",
+    "Impact": "High",
+    "Risk": null,
+    "Problem": "Use Availability zones for better resiliency and availability",
+    "Solution": "Use Availability zones for better resiliency and availability",
+    "ImpactedField": "Microsoft.Compute/virtualMachines",
+    "ImpactedValue": "vm-obo-obojpe1",
+    "ResourceId": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1",
+    "ResourceName": "vm-obo-obojpe1",
+    "ResourceType": "Microsoft.Compute/virtualMachines",
+    "ResourceGroupName": "rg-obo-obojpe1",
+    "LastUpdated": "2026-12-24T21:19:48.0550972Z",
+    "RecommendationId": "ac03ba5ac6310b571c16205a7f278be7c0fad42c67c68e4bef5e5ba766ad37bf",
+    "Id": "/subscriptions/1acecba7-23bd-4d4d-9770-0b11998514dc/resourcegroups/rg-obo-obojpe1/providers/microsoft.compute/virtualmachines/vm-obo-obojpe1/providers/Microsoft.Advisor/recommendations/ac03ba5ac6310b571c16205a7f278be7c0fad42c67c68e4bef5e5ba766ad37bf"
   }
 ]
