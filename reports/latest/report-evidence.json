@@ -1,8 +1,8 @@
 {
   "generation_method": "rule-based-fallback",
-  "runId": "51963903012",
+  "runId": "52001240487",
   "repository": "amex678/azure-inventory-insights-generator-ai",
-  "generatedAt": "2026-12-26T14:52:06.149762+00:00",
+  "generatedAt": "2026-12-26T20:03:42.8447778+00:00",
   "fallbackReason": "モデル応答から HTML を抽出できませんでした。",
   "metrics": {
     "resourcesTotal": 209,
@@ -17,9 +17,9 @@
     "advisorHigh": 88,
     "tagCoverage": 58.4
   },
-  "sourceRunId": "51963629786",
-  "sourceRunUrl": "https://github.com/amex678/azure-inventory-insights-generator-ai/actions/runs/51963629786",
-  "sourceHeadSha": "9539260a7e9c8e9bd6d922e3f934ee53475a3499",
-  "analysisRunId": "51963903012",
-  "analysisRunUrl": "https://github.com/amex678/azure-inventory-insights-generator-ai/actions/runs/51963903012"
+  "sourceRunId": "52000921657",
+  "sourceRunUrl": "https://github.com/amex678/azure-inventory-insights-generator-ai/actions/runs/52000921657",
+  "sourceHeadSha": "31a82bbea3e6276eb28311ed0f355c473ab0bb6d",
+  "analysisRunId": "52001240487",
+  "analysisRunUrl": "https://github.com/amex678/azure-inventory-insights-generator-ai/actions/runs/52001240487"
 }
